@@ -4,7 +4,7 @@
 
 🌐 **Live App:** Available for free at [calendario-assenze.netlify.app](https://calendario-assenze.netlify.app/)
 
-🇮🇹 The interface is in Italian.
+<img src="https://flagcdn.com/w20/it.png" alt="Italy" width="20"> The interface is in Italian.
 
 ## How it works
 
